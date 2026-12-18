@@ -1,0 +1,6 @@
+{
+  "name": "TecnoPuerto - Gestión de Servicio Técnico",
+  "description": "Sistema de registro de equipos en reparación, control de capacidad de taller, clientes y cálculo de costos estimados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
